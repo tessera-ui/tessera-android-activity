@@ -1,6 +1,6 @@
 [package]
 name = "tessera-android-activity"
-version = "0.6.1"
+version = "0.6.2"
 edition = "2021"
 keywords = ["android", "ndk"]
 readme = "../README.md"

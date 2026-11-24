@@ -6,9 +6,9 @@ version = 4
 name = "agdk-mainloop"
 version = "0.1.0"
 dependencies = [
- "android-activity",
  "jni",
  "paranoid-android",
+ "tessera-android-activity",
  "tracing",
  "tracing-log",
  "tracing-subscriber",
@@ -21,24 +21,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ddd31a130427c27518df266943a5308ed92d4b226cc639f5a8f1002816174301"
 dependencies = [
  "memchr",
-]
-
-[[package]]
-name = "android-activity"
-version = "0.6.0"
-dependencies = [
- "android-properties",
- "bitflags",
- "cc",
- "jni",
- "libc",
- "log",
- "ndk",
- "ndk-context",
- "ndk-sys 0.6.0+11769913",
- "num_enum",
- "simd_cesu8",
- "thiserror 2.0.18",
 ]
 
 [[package]]
@@ -466,6 +448,24 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
+]
+
+[[package]]
+name = "tessera-android-activity"
+version = "0.6.2"
+dependencies = [
+ "android-properties",
+ "bitflags",
+ "cc",
+ "jni",
+ "libc",
+ "log",
+ "ndk",
+ "ndk-context",
+ "ndk-sys 0.6.0+11769913",
+ "num_enum",
+ "simd_cesu8",
+ "thiserror 2.0.18",
 ]
 
 [[package]]
